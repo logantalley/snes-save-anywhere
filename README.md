@@ -1,0 +1,1 @@
+# snes-save-anywhere
